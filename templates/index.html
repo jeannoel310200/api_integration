@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inscription</title>
+  </head>
+  <body>
+    <form id="register-form">
+      <input name="first_name" placeholder="firstname" required />
+      <input name="last_name" placeholder="lastname" required />
+
+      <select name="gender" required>
+        <option value="Male">Homme</option>
+        <option value="Female">Femme</option>
+      </select>
+
+      <select name="country" required>
+        <option value="Madagascar">Madagascar</option>
+        <option value="France">France</option>
+      </select>
+
+      <select name="city" required>
+        <option value="Fianarantsoa">Fianarantsoa</option>
+        <option value="Antananarivo">Antananarivo</option>
+      </select>
+
+      <input type="email" name="email" placeholder="Email" required />
+      <input
+        type="password"
+        name="password"
+        placeholder="Password"
+        minlength="6"
+        maxlength="20"
+        required
+      />
+
+      <button type="submit">Register</button>
+      <p id="message"></p>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
